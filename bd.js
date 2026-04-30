@@ -1,8 +1,6 @@
 let times = [
     {
-        "posicao": 1,
         "time": "Novorizontino",
-        "pts": 16,
         "p": 8,
         "v": 5,
         "e": 1,
@@ -11,9 +9,7 @@ let times = [
         "gc": 10
     },
     {
-        "posicao": 2,
         "time": "Palmeiras",
-        "pts": 16,
         "p": 8,
         "v": 5,
         "e": 1,
@@ -22,9 +18,7 @@ let times = [
         "gc": 7
     },
     {
-        "posicao": 3,
         "time": "Bragantino",
-        "pts": 16,
         "p": 8,
         "v": 4,
         "e": 4,
@@ -33,9 +27,7 @@ let times = [
         "gc": 2
     },
     {
-        "posicao": 4,
         "time": "Portuguesa",
-        "pts": 15,
         "p": 8,
         "v": 5,
         "e": 0,
@@ -44,9 +36,7 @@ let times = [
         "gc": 7
     },
     {
-        "posicao": 5,
         "time": "Corinthians",
-        "pts": 14,
         "p ": 8,
         "v": 4,
         "e": 2,
@@ -55,9 +45,7 @@ let times = [
         "gc": 6
     },
     {
-        "posicao": 6,
         "time": "São Paulo",
-        "pts": 13,
         "p": 8,
         "v": 4,
         "e": 1,
@@ -66,9 +54,7 @@ let times = [
         "gc": 12
     },
     {
-        "posicao": 7,
         "time": "Capivariano",
-        "pts": 13,
         "p": 8,
         "v": 4,
         "e": 1,
@@ -77,9 +63,7 @@ let times = [
         "gc": 10
     },
     {
-        "posicao": 8,
         "time": "Santos",
-        "pts": 12,
         "p": 8,
         "v": 3,
         "e": 3,
@@ -88,9 +72,7 @@ let times = [
         "gc": 7
     },
     {
-        "posicao": 9,
         "time": "Guarani",
-        "pts": 12,
         "p": 8,
         "v": 3,
         "e": 3,
@@ -99,9 +81,7 @@ let times = [
         "gc": 7
     },
     {
-        "posicao": 10,
         "time": "Botafogo SP",
-        "pts": 11,
         "p": 8,
         "v": 3,
         "e": 2,
@@ -110,9 +90,7 @@ let times = [
         "gc": 9
     },
     {
-        "posicao": 11,
         "time": "Mirassol",
-        "pts": 8,
         "p": 8,
         "v": 2,
         "e": 2,
@@ -121,9 +99,7 @@ let times = [
         "gc": 8
     },
     {
-        "posicao": 12,
         "time": "Primavera",
-        "pts": 8,
         "p": 8,
         "v": 2,
         "e": 2,
@@ -132,9 +108,7 @@ let times = [
         "gc": 15
     },
     {
-        "posicao": 13,
         "time": "São Bernardo",
-        "pts": 8,
         "p": 8,
         "v": 2,
         "e": 2,
@@ -143,9 +117,7 @@ let times = [
         "gc": 10
     },
     {
-        "posicao": 14,
         "time": "Noroeste",
-        "pts": 8,
         "p": 8,
         "v": 1,
         "e": 5,
@@ -154,9 +126,7 @@ let times = [
         "gc": 11
     },
     {
-        "posicao": 15,
         "time": "Velo Clube",
-        "pts": 5,
         "p": 8,
         "v": 1,
         "e": 2,
@@ -165,9 +135,7 @@ let times = [
         "gc": 13
     },
     {
-        "posicao": 16,
         "time": "Ponte Preta",
-        "pts": 1,
         "p": 8,
         "v": 0,
         "e": 1,

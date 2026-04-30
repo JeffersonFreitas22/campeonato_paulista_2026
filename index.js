@@ -1,15 +1,14 @@
+// modulos externos
 import express from 'express'
 
-import { times } from '../banco/bd.js'
-import { pontos } from '../functions/pontos.js'
-import { saldoGols } from '../functions/SaldosGols.js'
-import { calcularDesempenho } from '../functions/desempenho.js' 
-
+// modulos internos
+import { times } from './bd.js'
+import { calcularPontos, calcularSaldo, calcularDesempenho } from './opc.js'
 const app = express()
 
 times.forEach(time => {
-  time.pts = pontos(time)
-  time.sg = saldoGols(time)
+  time.pts = calcularPontos(time)
+  time.sg = calcularSaldo(time)
 })
 
 function ordenarTimes() {
